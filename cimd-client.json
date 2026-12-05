@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githubusercontent.com/Vhailors/rc-cimd-docs/main/cimd-client.json",
+  "client_name": "rc-ce1faf3f9f-validator-probe",
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "client_credentials"
+  ],
+  "response_types": []
+}
